@@ -14,6 +14,7 @@ Only dates published by the ECB are stored; weekends and ECB holidays are not in
 | `plot_fx_rates.py` | Reads the reporting, monthly and yearly views and saves five charts. |
 | `fx_rates.sqbpro` | DB Browser for SQLite project file pointing to `fx_rates.db`, with saved SQL tabs for setup and walkthrough queries. |
 | `Validation_queries/validations.sql` | SQL validation, aggregation, consistency, pipeline audit, and downstream join queries. |
+| `design_note_ecb_fx_rates_pipeline.md` | Design rationale, data and calendar assumptions, reliability choices, trade-offs, and possible production evolution. |
 | `requirements.txt` | Pinned Python dependencies for the pipeline and charting scripts. |
 | `fx_rates.db` | SQLite database containing source observations, calculated rates, reference currencies, run history, and views. Created automatically if it does not exist. |
 | `charts/` | Output folder for the five generated PNG charts. Created automatically if needed. |
